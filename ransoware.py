@@ -69,14 +69,14 @@ def mostrarJanela():
 
     titulo = tk.Label(
         janela,
-        text="Teste confiramdo",
+        text="você foi hackeado!",
         font=("Arial", 16, "bold")
     )
     titulo.pack(pady=30)
 
     mensagem = tk.Label(
         janela,
-        text="Interface iniciada com sucesso!",
+        text="você foi hackeado!",
         font=("Arial", 11)
     )
     mensagem.pack(pady=10)
