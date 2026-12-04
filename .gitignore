@@ -1,0 +1,14 @@
+# Chaves de criptografia
+chave.key
+*.key
+
+# Arquivos Python temporários
+__pycache__/
+*.pyc
+
+# Configurações locais do VS Code
+.vscode/
+
+#senhas criptografadas
+Senhas.txt
+dadosConfidenciais
