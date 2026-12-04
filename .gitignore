@@ -9,6 +9,4 @@ __pycache__/
 # Configurações locais do VS Code
 .vscode/
 
-#senhas criptografadas
-Senhas.txt
-dadosConfidenciais
+

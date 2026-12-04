@@ -61,23 +61,27 @@ def mostrarJanela():
     #fundo da janela
     janela.configure(bg="black")
 
-    #carregar a imagem de fundo
-    imagen = tk.PhotoImage(file="imagenHack.png")  
-    #colocar a imagem de fundo na janela
-    fundo = tk.Label(janela, image=imagen)
-    fundo.place(x=0, y=0, relwidth=1, relheight=1)
+    # carregar e centralizar a imagem sobre o fundo preto
+    imagen = tk.PhotoImage(file="imagenHack.png")
+    fundo = tk.Label(janela, image=imagen, bg="black")
+    fundo.place(relx=0.5, rely=0.5, anchor="center")
 
     titulo = tk.Label(
         janela,
         text="você foi hackeado!",
-        font=("Arial", 16, "bold")
+        font=("Arial", 25),
+        bg="black",
+        fg="white"
+        
     )
     titulo.pack(pady=30)
 
     mensagem = tk.Label(
         janela,
         text="você foi hackeado!",
-        font=("Arial", 11)
+        font=("Arial", 11),
+        bg="black",
+        fg="white"
     )
     mensagem.pack(pady=10)
 
